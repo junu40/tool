@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ছবি প্যানেল</string>
+    <string name="service_desc">কিবোর্ড খুললে কিবোর্ডের ওপরে ছবির প্যানেল দেখায়। সেন্ড চাপলে ছবিগুলো চলমান চ্যাটে পেস্ট করে পাঠায়। এটি স্ক্রিনের কোনো লেখা সংরক্ষণ বা পাঠায় না।</string>
+</resources>
